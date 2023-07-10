@@ -48,9 +48,9 @@ C.  **Macintosh Install**
 	> Repeat the step (a), (b) and (c) to make sure if *gcc* and *make* have
 	> been installed successfully.
 
-2.  Root user login is required to install PgxSAVy dependencies through CPAN. By default, root user login is disabled in MAC OS. To know how to enable root login please follow the link [[http://support.apple.com/kb/ht1528]{.underline}](http://support.apple.com/kb/ht1528).
+2.  Root user login is required to install PgxSAVy dependencies through CPAN. By default, root user login is disabled in MAC OS. To know how to enable root login please follow the link [http://support.apple.com/kb/ht1528](http://support.apple.com/kb/ht1528).
 
-3.  Once the steps 1 and 2 are completed, go through sub-steps i. to x. one by one to install all the required modules/dependencies for PgxSAVy.
+3.  Once the steps 1 and 2 are completed, go through sub-steps i. to iii. one by one to install all the required modules/dependencies for PgxSAVy.
 
 	i.  Open the terminal and login by root user id.
 
