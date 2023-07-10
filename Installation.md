@@ -27,3 +27,9 @@ Open the terminal and login by root user id.
 Type CPAN and press enter, wait until it loads properly.
 Type install Statistics::Zed and press enter.  
 	Note: To check whether a module was installed correctly, the user needs to check the message install -- OK at the end of the CPAN terminal after each module installation. Once the modules are installed, the next section on 1.2 Dependencies can be ignored.
+
+##Dependencies
+PgxSAVy depends on several external CPAN modules for its functioning. Although effort has been put to use minimal dependencies and most scoring modules have been written ground up, these modules need to be installed (version numbers given in parenthesis, higher versions should work)-
+Statistics::Zed (0.10)– used in zscore estimation.
+InSilicoSpectro::InSilico::MassCalculator (not required to install, provided with tool)
+InSilicoSpectro::InSilico::Peptide (not required to install, provided with tool)
