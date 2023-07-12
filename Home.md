@@ -53,7 +53,7 @@ functionality and data flow during rescoring and annotation.
 In PgxSAVy, the following steps are followed during quality filtering
 and annotation -
 
--   Search result file is read and the related information is stored ina hash.
+-   Search result file is read and the related information is stored in a hash.
 
 -   Corresponding spectrum information for each scan is read from the mgf file and stored in a hash.
 
@@ -61,7 +61,7 @@ and annotation -
 
 -   Based on all these scores, a variant ambiguity score (VAS) is calculated.
 
--   A zscore is estimated based on distribution of scores and corresponding pvalue is estimated.
+-   A z-score is estimated based on distribution of scores and corresponding p-value is estimated.
 
 ## Rescoring formulae/methods in PgxSAVy
 
