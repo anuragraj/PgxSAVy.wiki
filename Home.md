@@ -1,6 +1,6 @@
 # Welcome to the PgxSAVy wiki!
 
-You can browse the pages serially by visiting the links provided ont he sidebar menu on the right
+You can browse the pages serially by visiting the links provided below, or on the sidebar menu on the right
 
 [1. Overview](https://github.com/anuragraj/PgxSAVy/wiki/1.-Overview)<br />
 [2. Installation](https://github.com/anuragraj/PgxSAVy/wiki/2.-Installation)<br />
