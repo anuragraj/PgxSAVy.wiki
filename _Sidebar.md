@@ -1,0 +1,7 @@
+* [Overview](https://github.com/anuragraj/PgxSAVy/wiki/Overview)
+* [Installation](https://github.com/anuragraj/PgxSAVy/wiki/Installation)
+* [Dependencies](https://github.com/anuragraj/PgxSAVy/wiki/Dependencies)
+* [Usage](https://github.com/anuragraj/PgxSAVy/wiki/Usage)
+* [Examples](https://github.com/anuragraj/PgxSAVy/wiki/Examples)
+* [Support](https://github.com/anuragraj/PgxSAVy/wiki/Support)
+* [FAQs](https://github.com/anuragraj/PgxSAVy/wiki/Frequently-Asked-Questions)
