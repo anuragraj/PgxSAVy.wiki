@@ -63,7 +63,7 @@ needs to check the message *install \-- OK* at the end of the CPAN
 terminal after each module installation. Once the modules are installed,
 the next section on ***1.2 Dependencies*** can be ignored.
 
-## Bioannottaion variant database download
+## Bioannotation variant database download
 Varinat database from Uniprot is required to be downloaded from followink link:   
 Link: https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/variants/homo_sapiens_variation.txt.gz   
 
